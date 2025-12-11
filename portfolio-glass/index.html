@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yeeshukant Jaishy — Frontend Developer</title>
+    <meta name="description"
+        content="Portfolio of Yeeshukant Jaishy — Frontend Developer specializing in modern web interfaces." />
+
+    <!-- Design System -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">My Portfolio<span>.</span></div>
+            <button class="mobile-toggle" aria-label="Toggle Navigation">
+                <i data-lucide="menu"></i>
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="#hero" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section">
+            <div class="container" style="padding-top: 6rem;">
+                <div class="animate-on-scroll">
+                    <p
+                        style="color: var(--accent-primary); font-weight: 600; letter-spacing: 1px; margin-bottom: 1rem;">
+                        HI, MY NAME IS</p>
+                    <h1>Yeeshukant Jaishy.</h1>
+                    <h2 style="color: var(--text-muted); font-size: 2rem;">I build things for the web.</h2>
+                    <p style="max-width: 600px; font-size: 1.1rem; margin-top: 1.5rem;">
+                        I'm a Frontend Developer based in India. I specialize in building precise, responsive, and
+                        accessible digital experiences. Currently working on college projects and exploring modern web
+                        technologies.
+                    </p>
+                    <div style="margin-top: 2.5rem; display: flex; gap: 1rem;">
+                        <a href="#projects" class="btn btn-primary">Check out my work</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="animate-on-scroll glass-card">
+                    <h2 class="section-title">01. About Me</h2>
+                    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; align-items: start;">
+                        <div>
+                            <p>
+                                I'm Yeeshukant — a passionate developer who loves creating clean, usable frontends. My
+                                journey involves working on various student projects and freelance gigs, focusing on
+                                bridging the gap between design and engineering.
+                            </p>
+                            <p>
+                                Currently, I'm pursuing my Bachelor's degree and honing my skills in web development and
+                                basic DevOps. I enjoy experimenting with new technologies and finding efficient
+                                solutions to problems.
+                            </p>
+                            <h3 style="margin-top: 2rem; margin-bottom: 1rem; font-size: 1.1rem;">Tech Stack</h3>
+                            <ul
+                                style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; list-style: none; padding: 0; color: var(--text-muted);">
+                                <li><i data-lucide="chevron-right"
+                                        style="width:16px; display:inline; vertical-align:text-bottom; color: var(--accent-primary);"></i>
+                                    JavaScript (ES6+)</li>
+                                <li><i data-lucide="chevron-right"
+                                        style="width:16px; display:inline; vertical-align:text-bottom; color: var(--accent-primary);"></i>
+                                    Java</li>
+                                <li><i data-lucide="chevron-right"
+                                        style="width:16px; display:inline; vertical-align:text-bottom; color: var(--accent-primary);"></i>
+                                    HTML & CSS</li>
+                                <li><i data-lucide="chevron-right"
+                                        style="width:16px; display:inline; vertical-align:text-bottom; color: var(--accent-primary);"></i>
+                                    Git & GitHub</li>
+                                <li><i data-lucide="chevron-right"
+                                        style="width:16px; display:inline; vertical-align:text-bottom; color: var(--accent-primary);"></i>
+                                    Basic DevOps</li>
+                                <li><i data-lucide="chevron-right"
+                                        style="width:16px; display:inline; vertical-align:text-bottom; color: var(--accent-primary);"></i>
+                                    React (Learning)</li>
+                            </ul>
+                        </div>
+                        <!-- Experience Info similar to original site -->
+                        <div style="padding-left: 1rem; border-left: 1px solid var(--border-light);">
+                            <h3 style="font-size: 1.25rem;">Experience</h3>
+                            <div style="margin-top: 1rem;">
+                                <h4 style="font-size: 1rem;">Student & Freelance</h4>
+                                <p style="font-size: 0.85rem; margin-top: 0.2rem;">2023 – Present</p>
+                                <ul style="padding-left: 1rem; font-size: 0.9rem; color: var(--text-muted);">
+                                    <li>Built responsive portfolio templates.</li>
+                                    <li>Automated medicine dispenser project (Embedded + Web).</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">02. Some Things I've Built</h2>
+
+                <div
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+
+                    <!-- Project 1: Portfolio -->
+                    <div class="glass-card animate-on-scroll">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1.5rem;">
+                            <i data-lucide="folder" size="40" color="var(--accent-primary)"></i>
+                            <div style="display: flex; gap: 1rem;">
+                                <a href="https://github.com/YeeshukantJaishy?tab=repositories" target="_blank"
+                                    aria-label="GitHub"><i data-lucide="github"></i></a>
+                                <a href="#" target="_blank" aria-label="External Link"><i
+                                        data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <h3>Personal Portfolio</h3>
+                        <p style="margin-top: 1rem;">
+                            The modern, glassmorphic portfolio website you are looking at right now. Built to showcase
+                            my projects and skills with a premium design.
+                        </p>
+                        <p style="font-size: 0.85rem; margin-top: auto; color: var(--accent-primary);">HTML CSS
+                            JavaScript</p>
+                    </div>
+
+                    <!-- Project 2: Healthcare App -->
+                    <div class="glass-card animate-on-scroll">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1.5rem;">
+                            <i data-lucide="smartphone" size="40" color="var(--accent-primary)"></i>
+                            <div style="display: flex; gap: 1rem;">
+                                <a href="#" target="_blank" aria-label="External Link"><i
+                                        data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <h3>Healthcare App</h3>
+                        <p style="margin-top: 1rem;">
+                            A comprehensive mobile application for monitoring patient health records and scheduling
+                            appointments. Built with native Android technologies.
+                        </p>
+                        <p style="font-size: 0.85rem; margin-top: auto; color: var(--accent-primary);">Kotlin Android
+                            Studio Firebase</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section" style="text-align: center; max-width: 600px; margin: 0 auto;">
+            <div class="container animate-on-scroll">
+                <p style="color: var(--accent-primary);">03. What's Next?</p>
+                <h2 style="font-size: 3rem;">Get In Touch</h2>
+                <p>
+                    I'm currently looking for new opportunities and collaborations. Whether you have a question or just
+                    want to say hi, my inbox is always open!
+                </p>
+                <div style="margin-top: 2rem; font-size: 1.25rem; font-weight: 600; color: var(--text-main);">
+                    <i data-lucide="mail"
+                        style="vertical-align: middle; margin-right: 8px; color: var(--accent-primary);"></i>
+                    y.jaishy7@gmail.com
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer style="text-align: center; padding: 2rem; color: var(--text-muted); font-size: 0.9rem;">
+        <div class="container">
+            <div style="display: flex; justify-content: center; gap: 1.5rem; margin-bottom: 1.5rem;">
+                <a href="https://github.com/YeeshukantJaishy?tab=repositories" target="_blank"><i
+                        data-lucide="github"></i></a>
+                <a href="https://www.linkedin.com/in/yeeshukant-jaishy-16aa6a354/" target="_blank"><i
+                        data-lucide="linkedin"></i></a>
+            </div>
+            <p>Designed & Built by Yeeshukant Jaishy</p>
+            <p style="font-size: 0.8rem; opacity: 0.8;">© <span id="year">2025</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+        // Dynamic Year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
